@@ -1,0 +1,75 @@
+# =============================================================================
+# EUCGT-FD: Explainable and Uncertainty-Calibrated Graph-Temporal
+# Fraud Detection for Financial Transaction Networks
+#
+# Requirements File
+# Author  : Kolade Opeyemi Samuel (50029037)
+# Platform: Kaggle Notebooks (GPU — P100 / T4)
+#
+# IMPORTANT — PyTorch Geometric install order
+# -------------------------------------------
+# PyG (torch-scatter, torch-sparse, torch-cluster, torch-geometric) must be
+# installed AFTER PyTorch and the wheel URL must match your torch + CUDA
+# version exactly. The notebook handles this automatically at runtime.
+#
+# For manual local install, replace {TORCH} and {CUDA} with your values:
+#   TORCH=2.1.0  CUDA=cu118   (example — Kaggle default as of 2024)
+#
+#   pip install torch==${TORCH} torchvision torchaudio \
+#       --index-url https://download.pytorch.org/whl/${CUDA}
+#
+#   pip install torch-scatter torch-sparse torch-cluster torch-geometric \
+#       -f https://data.pyg.org/whl/torch-${TORCH}+${CUDA}.html
+#
+# All other packages below can be installed with:
+#   pip install -r requirements.txt
+# =============================================================================
+
+
+# ── Core scientific stack ─────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+
+# ── Machine learning ──────────────────────────────────────────────────────────
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+optuna>=3.3.0
+
+
+# ── Deep learning (PyTorch) ───────────────────────────────────────────────────
+# Install PyTorch separately first — see header note above.
+# torch>=2.0.0
+# torchvision>=0.15.0
+# torchaudio>=2.0.0
+
+# PyTorch Geometric — install separately with matching wheel URL (see header).
+# torch-scatter
+# torch-sparse
+# torch-cluster
+# torch-geometric>=2.3.0
+
+
+# ── Probability calibration ───────────────────────────────────────────────────
+netcal>=1.3.0
+
+
+# ── Explainability ────────────────────────────────────────────────────────────
+shap>=0.43.0
+
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+tqdm>=4.66.0
+statsmodels>=0.14.0
+
+
+# ── Notebook / display (Kaggle / Jupyter) ────────────────────────────────────
+ipython>=8.0.0
+jupyterlab>=4.0.0        # optional — only needed for local notebook execution
