@@ -7,7 +7,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Under%20Review-yellow)](https://www.journals.elsevier.com/information-sciences)
 
-> **MSc Data Science Thesis** — Kolade Opeyemi Samuel (Student ID: 50029037)  
+> **MSc Data Science Thesis** - Kolade Opeyemi Samuel (Student ID: 50029037)  
 > University of Europe for Applied Sciences, Potsdam, Germany  
 > Target journal: *Information Sciences* (Elsevier)
 
